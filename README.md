@@ -18,6 +18,8 @@ node serve.mjs
 # → http://localhost:3000
 ```
 
+## Visit the deployed site here on vercel: 
+[beautiful_websites_project_deployed](https://pmmp-1-beautiful-websites.vercel.app/)
 ## Learnings & Write-up
 
 Read about the lessons, decisions, and commitment behind this project:
